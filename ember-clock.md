@@ -1,7 +1,3 @@
-Welcome to the ember-clock wiki!
-
-# ember-clock
-
 Ember-clock is an Ember addon that provides a clock service.  The clock synchronises to the local host's system clock.  The clock can be used to display the time or can be used to update time sensitive properties.
 
 ## ClockService
