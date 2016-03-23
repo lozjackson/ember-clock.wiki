@@ -1,4 +1,6 @@
-Ember-clock is an Ember addon that provides a clock service.  The clock synchronises to the local host's system clock and can be used to display the time or can be used to update time sensitive properties.
+Ember-clock is an Ember addon that provides a clock service.  The clock synchronizes to
+the local host system clock and can be used to display the time or can be used to
+update time sensitive properties.
 
 ## ClockService
 
@@ -9,25 +11,16 @@ To use the clock in a template or in computed properties, bind to the clock's
 
 In templates:
 
-  ```
-  {{clock.hour}}
-  {{clock.minute}}
-  {{clock.second}}
-  ```
+```
+{{clock.hour}}
+{{clock.minute}}
+{{clock.second}}
+```
 
-You can observe the clock in computed properties..
+In computed properties:
 
-  ```
-  property: Ember.computed( 'clock.minute', ... function () {
-    // this will update every minute
-  })
-  ```
-
-For example you might have an event scheduling system where the events need to update their status as the time changes.
-
-  ```
-  // this property will update every minute
-  status: Ember.computed( 'clock.minute', 'model.status', function () {
-    return this.get('model.status');
-  })
-  ```
+```
+property: Ember.computed('clock.second', function () {
+  // this will update every second
+})
+```
